@@ -4,7 +4,7 @@
 namespace ІПЗЛР2
 {
 
-    using namespace System;
+	using namespace System; // Основні простори імен .NET
     using namespace System::ComponentModel;
     using namespace System::Collections;
     using namespace System::Windows::Forms;

@@ -7,8 +7,8 @@ int main(array<System::String^>^ args)
     Console::OutputEncoding = System::Text::Encoding::GetEncoding(1251);
     Console::InputEncoding = System::Text::Encoding::GetEncoding(1251);
 
-    int n; 
-    int T; 
+	int n;  // Кількість електроустановок
+	int T;  // Кількість років спостережень
 
     Console::Write("Введіть кількість електроустановок: ");
     n = Convert::ToInt32(Console::ReadLine());
